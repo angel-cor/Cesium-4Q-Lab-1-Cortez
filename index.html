@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="My Name">
+    </head>
+    <body>
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm();">
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name" required>
+
+            <br><br>
+
+            <hr>
+
+            <div>
+                <p>Checkout Market:</p>
+                <p>[Please input the quantity of the item you'd purchase.]</p>
+                 
+                <br>
+
+                <label for="quantity1"> Pen </label>
+                <input type="number" name="quantity1" id="quantity1" required>
+                
+                <br>
+
+                <label for="quantity2"> Paper </label>
+                <input type="number" name="quantity2" id="quantity2" required>
+
+            </div>
+            
+            <hr> 
+
+            <label for="payment">Payment Recieved:</label>
+            <input type="number" name="payment" id="payment" required>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <script src="script.js"></script>
+    </body>
+</html>
